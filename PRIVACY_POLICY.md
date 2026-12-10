@@ -1,5 +1,9 @@
 # Privacy Policy
 
+<nav aria-label="Legal information">
+<a href="https://sprintrunapp.github.io/SprintRun-Android/PRIVACY_POLICY.html">Privacy Policy</a> · <a href="https://sprintrunapp.github.io/SprintRun-Android/delete-account.html">Account Deletion</a>
+</nav>
+
 **Effective Date:** June 19, 2025
 
 Thank you for using SprintRun. Your privacy is important to us. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application.

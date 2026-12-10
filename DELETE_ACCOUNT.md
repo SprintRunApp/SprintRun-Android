@@ -1,11 +1,5 @@
-# Delete Account – SprintRun
+# Account Deletion — SprintRun
 
-To request deletion of your account and all associated data:
+Read [How to Delete Your SprintRun Account](https://sprintrunapp.github.io/SprintRun-Android/delete-account.html) for the current in-app and email instructions, ownership verification, data deletion and retention information, and Google Play subscription guidance.
 
-- Open the SprintRun app
-- Go to `Settings` → `Account` → `Delete Account`
-- Confirm deletion in the popup
-
-Your account and all stored data will be permanently removed.
-
-If you experience any issues, contact us at: contact@sprintrunapp.com
+[Privacy Policy](https://sprintrunapp.github.io/SprintRun-Android/PRIVACY_POLICY.html)
